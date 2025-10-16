@@ -1,0 +1,12 @@
+ledDisplay.c:13:6:display7SEG	32	static
+ledDisplay.c:41:6:clearAllLED7SEG	8	static
+ledDisplay.c:48:6:update7SEG	16	static
+ledDisplay.c:84:6:updateLEDBuffer	16	static
+ledDisplay.c:97:6:clearAllTrafficLED	8	static
+ledDisplay.c:106:6:setRED_GREEN	8	static
+ledDisplay.c:115:6:setRED_YELLOW	8	static
+ledDisplay.c:124:6:setGREEN_RED	8	static
+ledDisplay.c:133:6:setYELLOW_RED	8	static
+ledDisplay.c:142:6:blinkRED	8	static
+ledDisplay.c:151:6:blinkYELLOW	8	static
+ledDisplay.c:160:6:blinkGREEN	8	static

@@ -1,0 +1,3 @@
+trafficLight.c:41:6:traffic_light_init	8	static
+trafficLight.c:52:6:traffic_light_run	8	static
+trafficLight.c:100:6:mode_selection_run	16	static
